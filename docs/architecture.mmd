@@ -1,0 +1,15 @@
+flowchart LR
+  A[Utilisateur / Client] --> B[OAuth Gmail]
+  B --> C[Scan is:unread]
+  C --> D[Classification IA ou règles]
+  D --> E[review.jsonl]
+  E --> F{Validation humaine}
+  F -->|approved=true| G[Libellés thématiques]
+  F -->|spam_eligible + seuil| H[Spam / Junk]
+  F -->|refus| I[Aucune action]
+  G --> J[audit.json]
+  H --> J
+  style A fill:#eef2ff,stroke:#4f46e5
+  style F fill:#fff7ed,stroke:#ea580c
+  style H fill:#fee2e2,stroke:#dc2626
+  style J fill:#ecfdf5,stroke:#059669
