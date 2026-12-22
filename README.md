@@ -1,2 +1,2 @@
 # gmail-triage-agent
-Projet sur la creation d'un agent IA qui trie des centeaines de mails pour une meilleurs orgnisation
+Projet sur la creation d'un agent IA qui trie des centaines de mails pour une meilleurs orgnisation
